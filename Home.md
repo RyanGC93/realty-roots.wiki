@@ -2,8 +2,10 @@ Welcome to the realty-roots wiki!
 
 Wikis documenting for this project are...
 
+## This Project
 
-
+[Mission](https://github.com/RyanGC93/realty-roots/wiki/Mission)
+[About](https://github.com/RyanGC93/realty-roots/wiki/About)
 
 ## Tech Experience
 
