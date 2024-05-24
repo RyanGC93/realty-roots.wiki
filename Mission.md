@@ -1,4 +1,5 @@
-# Realty Roots
+![Image](https://i.imgur.com/X5CBVwG.png)
+
 **Realty Roots: Cultivating Vibrant Communities One Property At A Time**
 
 ## Mission Statement
