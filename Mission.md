@@ -1,3 +1,6 @@
+# Realty Roots
+**Realty Roots: Cultivating Vibrant Communities**
+
 ## Mission Statement
 
 At Realty Roots, our mission is to invest in properties that not only generate sustainable financial returns but also foster vibrant, inclusive communities. We are committed to revitalizing neighborhoods facing gentrification through ethical investment practices, community engagement, and sustainable development. By prioritizing social responsibility alongside profitability, we aim to create long-term value for both our investors and the communities we serve. Our dedication to transparency, integrity, and collaboration guides us in making impactful investments that contribute to the well-being and resilience of the neighborhoods we touch.
