@@ -11,7 +11,83 @@
     - **Why Chosen:** Node.js is a runtime environment that allows for server-side scripting using JavaScript. Its non-blocking, event-driven architecture makes it ideal for handling multiple requests efficiently, which is crucial for an application that will serve numerous users simultaneously.
 2. **Express.js**
     - **Why Chosen:** Express.js is a web application framework for Node.js, providing a robust set of features to develop web and mobile applications. It simplifies the development of server-side applications and APIs, making it a suitable choice for building the backend services required by Realty Roots.
+### Frontend Testing Framework
 
+1. **Jest**
+    
+    - **Why Chosen:** Jest is a JavaScript testing framework developed by Facebook, known for its simplicity and extensive feature set. It is well-suited for testing React applications due to its built-in support for assertions, mocking, and snapshot testing.
+    - **Key Features:**
+        - Zero configuration setup
+        - Parallel test execution
+        - Built-in coverage reports
+        - Snapshot testing for UI components
+2. **React Testing Library**
+    
+    - **Why Chosen:** React Testing Library is a lightweight solution for testing React components. It encourages testing user interactions rather than implementation details, leading to more reliable and maintainable tests.
+    - **Key Features:**
+        - Focus on testing component behavior
+        - Simple API for interacting with the DOM
+        - Works well with Jest
+3. **Cypress**
+    
+    - **Why Chosen:** Cypress is an end-to-end testing framework that provides fast, reliable, and easy-to-write tests for modern web applications. It allows testing of the entire application flow, ensuring that the frontend works seamlessly with the backend.
+    - **Key Features:**
+        - Real-time reloads
+        - Time-travel debugging
+        - Automatic waiting
+        - Network traffic control and stubbing
+
+### Backend Testing Framework
+
+1. **Mocha**
+    
+    - **Why Chosen:** Mocha is a flexible and popular JavaScript testing framework for Node.js. It provides a rich set of features for testing asynchronous code and allows for a high degree of customization.
+    - **Key Features:**
+        - Support for asynchronous testing
+        - Simple and flexible structure
+        - Works well with various assertion libraries (e.g., Chai)
+2. **Chai**
+    
+    - **Why Chosen:** Chai is an assertion library that can be used with Mocha. It provides a readable and expressive syntax for writing assertions, which improves the clarity of test cases.
+    - **Key Features:**
+        - Support for BDD (Behavior-Driven Development) and TDD (Test-Driven Development) styles
+        - Rich set of assertions
+        - Extensible with plugins
+3. **Sinon**
+    
+    - **Why Chosen:** Sinon is a powerful library for spies, stubs, and mocks. It helps in testing complex interactions and behaviors in the backend by isolating the code under test.
+    - **Key Features:**
+        - Standalone test spies, stubs, and mocks
+        - Compatible with any testing framework
+        - Support for fake timers and HTTP requests
+4. **Supertest**
+    
+    - **Why Chosen:** Supertest is an HTTP assertion library that works with Node.js. It simplifies the process of testing APIs by providing a high-level abstraction for making HTTP requests and assertions.
+    - **Key Features:**
+        - Seamless integration with Mocha
+        - Easy-to-use API for testing HTTP endpoints
+        - Supports assertions on responses
+
+### Summary of the Testing Framework
+
+#### Frontend:
+
+- **Jest**: Unit and snapshot testing for JavaScript/React.
+- **React Testing Library**: Behavior-driven component testing.
+- **Cypress**: End-to-end testing.
+
+#### Backend:
+
+- **Mocha**: Flexible and powerful testing framework for Node.js.
+- **Chai**: Readable and expressive assertions.
+- **Sinon**: Spies, stubs, and mocks for testing interactions.
+- **Supertest**: HTTP assertions for API testing.
+
+### Integration and Continuous Testing
+
+To ensure continuous testing and integration, it is recommended to use CI/CD tools such as **GitHub Actions** or **Jenkins**. These tools can automate the execution of tests on every code push, pull request, or scheduled intervals, providing immediate feedback on code quality and stability.
+
+By adopting this comprehensive testing framework, Realty Roots can ensure that both the frontend and backend components of the application are thoroughly tested, leading to higher quality, more reliable, and maintainable software.
 ### Database
 
 1. **Firebase (Firestore)**
