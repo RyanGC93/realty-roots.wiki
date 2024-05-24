@@ -1,5 +1,5 @@
 # Realty Roots
-**Realty Roots: Cultivating Vibrant Communities**
+**Realty Roots: Cultivating Vibrant Communities One Property At A Time**
 
 ## Mission Statement
 
