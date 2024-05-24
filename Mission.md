@@ -16,27 +16,27 @@ Generating revenue responsibly while being socially responsible involves a multi
 - **Inclusive Planning**: Involve local residents in the planning and development process to ensure their needs and preferences are considered.
 - **Support Local Businesses**: Prioritize leasing to local businesses, particularly those that provide essential services to the community.
 
-### 4\. **Balanced Profitability**
+### 3\. **Balanced Profitability**
 
 - **Social Impact Metrics**: Develop metrics to measure social impact alongside financial performance. Regularly report on both to maintain accountability.
 - **Long-Term Investments**: Focus on long-term value creation rather than short-term gains, considering the broader impact on the community over time.
 
-### 5\. **Partnerships and Collaborations**
+### 4\. **Partnerships and Collaborations**
 
 - **Nonprofits and Government**: Partner with nonprofits and local governments to access grants, subsidies, and support for community-focused projects.
 - **Educational Programs**: Collaborate with educational institutions to offer training and employment opportunities to local residents.
 
-### 6\. **Innovative Revenue Streams**
+### 5\. **Innovative Revenue Streams**
 
 - **Mixed-Use Developments**: Create mixed-use properties that combine residential, commercial, and recreational spaces to enhance community vibrancy and diversify income.
 - **Community Spaces**: Develop community spaces such as parks, community centers, and cultural hubs that can also generate revenue through events and memberships.
 
-### 7\. **Impact Investing**
+### 6\. **Impact Investing**
 
 - **Social Bonds**: Issue social impact bonds to raise capital from investors interested in both financial returns and social outcomes.
 - **Community Investment Funds**: Establish funds that allow community members to invest in local projects, giving them a stake in the success of the neighborhood.
 
-### 8\. **Ongoing Community Support**
+### 7\. **Ongoing Community Support**
 
 - **Resident Programs**: Offer programs such as financial literacy workshops, job training, and healthcare services to support the well-being of residents.
 - **Continuous Feedback**: Create channels for continuous feedback from the community to adapt and improve your projects based on their needs and concerns.
