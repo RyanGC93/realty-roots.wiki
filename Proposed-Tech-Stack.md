@@ -46,11 +46,7 @@
     - **Why Chosen:** FCM provides a reliable and battery-efficient connection between servers and devices. It allows for sending notifications and messages to engage users, which is crucial for community engagement and real-time updates.
 
 ### Development Tools
-
-1. **Visual Studio Code**
-    
-    - **Why Chosen:** Visual Studio Code is a lightweight, open-source code editor that supports a wide range of programming languages and frameworks. Its extensive marketplace offers numerous extensions that enhance productivity and development experience.
-2. **GitHub**
+1. **GitHub**
     
     - **Why Chosen:** GitHub is a platform for version control and collaboration. It facilitates code sharing, review, and project management, enabling efficient teamwork and continuous integration practices.
 
